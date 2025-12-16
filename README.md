@@ -22,7 +22,7 @@ Refer to this link : [download tesseract](https://tesseract-ocr.github.io/tessdo
 1. **Clone the repository**
 
 ```bash
-git clone git@gitlab.univ-lr.fr:project-xiatech/project_xiatech.git
+git clone https://github.com/FlorisRimb/card_identification.git
 cd card_identification
 ```
 
